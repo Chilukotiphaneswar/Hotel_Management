@@ -9,6 +9,10 @@ Hotel Management System is a MySQL database project designed to manage customer 
 **Tool:** MySQL Workbench  
 **Core tables:** 4
 
+---
+ER Digram
+<img src="https://raw.githubusercontent.com/Chilukotiphaneswar/Hotel_Management/refs/heads/main/er.png" alt="">
+
 ## Project Aim
 
 The main aim of the Hotel Management System is to organize hotel customer, room, booking, and payment information in a relational database. The project demonstrates how SQL can support everyday hotel tasks such as checking reservations, viewing room availability, and tracking payments.
